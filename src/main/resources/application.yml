@@ -5,7 +5,7 @@ spring:
     url: jdbc:postgresql://localhost:5432/ecomdb #or embarkx to use the db automatically created and assoc with the user
     driver-class-name: org.postgresql.Driver
     username: embarkx
-    password: ${DB_PASSWORD}
+    password:${DB_PASSWORD}
   jpa:
     database: PostgreSQL
     show-sql: true
